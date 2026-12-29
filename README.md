@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Kirtan-Kumar
+- 👋 Hi, I’m @Kirtan-Khemani
 - 👀 I’m interested in Programming
 - 🌱 I’m currently Stundent
 - 💞️ I’m looking to collaborate on project of Cyber-Security
